@@ -1,0 +1,65 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+.taste-skill/
+
+.vercel
+.env*
+!.env.example
+
+# project-specific: non-code / private files
+.vercel
+.impeccable
+.env*
+!.env.example
+Novadent S-Key.txt
+Novadent Emails.*
+Novadent Group Domain & Email Invoice.pdf
+Novadent site changes.pptx
+Novadent_Website_Content_Guide.docx
+Novadent_site_changes.md
+Novadent Gold Dust Tooth Hero Animation Design.md
+novadent.md
+SEO-AUDIT.*
+New folder/
+assets-src/
+Gold tooth no background.png
+Golden Tooth Emblem on Marble Pedestal.png
