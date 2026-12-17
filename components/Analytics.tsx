@@ -16,7 +16,7 @@ export function Analytics() {
       else if (href.startsWith("mailto:")) trackEvent("email_click", details);
       else if (href.startsWith("https://share.google/") && practice) trackEvent("directions_click", details);
       else if (href.startsWith("/contact?practice=") && practice) trackEvent("practice_select", details);
-      else if (href === "/contact" && a?.textContent?.includes("Book an Appointment")) {
+      else if (href === "/contact" && (a?.getAttribute("aria-label") === "Book an Appointment" || a?.textContent?.includes("Book an Appointment"))) {
         trackEvent("book_appointment_click");
       }
       else if (/^https?:\/\/(wa\.me|api\.whatsapp\.com|web\.whatsapp\.com|chat\.whatsapp\.com)\b/.test(href)) trackEvent("whatsapp_click", details);
