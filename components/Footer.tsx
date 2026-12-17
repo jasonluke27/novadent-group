@@ -31,8 +31,8 @@ export function Footer() {
             {practices.live.map((p) => (
               <li key={p.slug}>
                 <p className="font-bold text-gold">{p.name}</p>
-                {p.phone && <a href={`tel:${p.phone.replace(/[^+\d]/g, "")}`} className={`block ${link}`}>{p.phone}</a>}
-                {p.email && <a href={`mailto:${p.email}`} className={`block ${link}`}>{p.email}</a>}
+                {p.phone && <a data-practice={p.slug} href={`tel:${p.phone.replace(/[^+\d]/g, "")}`} className={`block ${link}`}>{p.phone}</a>}
+                {p.email && <a data-practice={p.slug} href={`mailto:${p.email}`} className={`block ${link}`}>{p.email}</a>}
               </li>
             ))}
             {waHref && <li><a href={waHref} className={link}>WhatsApp</a></li>}

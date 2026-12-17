@@ -58,7 +58,7 @@ export const services: Service[] = [
     slug: "implants-oral-surgery",
     icon: "implant",
     title: "Dental Implants & Oral Surgery",
-    card: "Advanced treatment options including dental implants, wisdom tooth removal, bone augmentation and soft-tissue grafting, where clinically appropriate.",
+    card: "Ask about planned dental implant and oral surgery services in Durban, including wisdom tooth removal. Contact Novadent to confirm availability.",
     body: "Novadent plans to offer advanced services including dental implants, wisdom tooth removal, soft-tissue grafting and bone augmentation. Suitability depends on an individual clinical assessment and treatment plan.",
     includes: ["Dental implants", "Wisdom tooth removal", "Soft-tissue grafting", "Bone augmentation"],
     fit: "An examination is needed to assess your suitability and discuss the treatment plan, risks, alternatives and costs.",

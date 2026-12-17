@@ -16,6 +16,7 @@ export function ContactForm({ defaultPractice = "" }: { defaultPractice?: string
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
+    if (status === "sending") return;
     const data = Object.fromEntries(new FormData(e.currentTarget)) as Record<string, string>;
     const errs: Record<string, string> = {};
     if (!data.name?.trim()) errs.name = "Please enter your full name.";
@@ -29,7 +30,9 @@ export function ContactForm({ defaultPractice = "" }: { defaultPractice?: string
     setStatus("sending");
     try {
       const res = await fetch("/api/enquiry", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(data) });
-      if (res.ok) trackEvent("form_submit", { form_name: "contact_enquiry" });
+      if (res.ok && !data.website) {
+        trackEvent("form_submit", { form_name: "contact_enquiry", practice: data.practice });
+      }
       setStatus(res.ok ? "sent" : "error");
     } catch {
       setStatus("error");

@@ -6,7 +6,7 @@ export const site = {
   shortName: "Novadent",
   tagline: "Accessible advanced dentistry. For brighter tomorrows.",
   taglineConfirmed: false,
-  url: "https://www.novadent.example", // [CONFIRM] production domain
+  url: "https://www.novadentgroup.co.za",
   // Contact details are placeholders until the client confirms them. Never invent these.
   contact: {
     phone: null as string | null, // e.g. "+27 31 000 0000"
@@ -103,7 +103,7 @@ export const team = {
 
 export const practices = {
   heading: "Our practices",
-  copy: "Novadent's core practices are planned for KwaZulu-Natal, with a long-term vision to expand across all nine provinces of South Africa, bringing quality, accessible dental care to more communities nationwide.",
+  copy: "Choose between our two Durban practices at Medical on Montpelier in Windermere and Apex Medical Centre in Chatsworth. Find directions or send an enquiry to your preferred practice.",
   // One record per practice. Contact details are optional and filled in as the client confirms them.
   // Enquiry emails are NOT stored here: they live in server env vars (see app/api/enquiry/route.ts).
   live: [

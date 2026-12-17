@@ -23,4 +23,7 @@ export function setConsent(granted: boolean) {
   window.gtag?.("consent", "update", {
     ad_storage: state, analytics_storage: state, ad_user_data: state, ad_personalization: state,
   });
+  // GTM sees the button click before React updates consent. Queue a separate
+  // signal after the update so a first-time visitor needs no page reload.
+  if (granted) trackEvent("nd_analytics_granted");
 }

@@ -18,7 +18,11 @@ export async function generateMetadata({ params }: PageProps<"/services/[slug]">
   const { slug } = await params;
   const s = services.find((x) => x.slug === slug);
   if (!s) return {};
-  return { title: `${s.title} | Novadent`, description: s.body.slice(0, 155).replace(/\s\S*$/, "…"), alternates: { canonical: `/services/${s.slug}` } };
+  return {
+    title: `${s.title} in Durban | Novadent`,
+    description: s.card,
+    alternates: { canonical: `/services/${s.slug}` },
+  };
 }
 
 export default async function ServicePage({ params }: PageProps<"/services/[slug]">) {
