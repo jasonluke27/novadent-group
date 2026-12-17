@@ -35,8 +35,8 @@ export default async function ContactPage({ searchParams }: { searchParams: Prom
                     <p className="font-bold text-gold">{p.name}</p>
                     {p.locatedIn && <p className="text-sm text-ivory/68">{p.locatedIn}</p>}
                     <p className="text-ivory/85">{p.address}</p>
-                    {p.phone && <a href={`tel:${p.phone.replace(/[^+\d]/g, "")}`} className="block text-ivory/85 hover:text-gold-bright">{p.phone}</a>}
-                    {p.email && <a href={`mailto:${p.email}`} className="text-ivory/85 hover:text-gold-bright">{p.email}</a>}
+                    {p.phone && <a data-practice={p.slug} href={`tel:${p.phone.replace(/[^+\d]/g, "")}`} className="block text-ivory/85 hover:text-gold-bright">{p.phone}</a>}
+                    {p.email && <a data-practice={p.slug} href={`mailto:${p.email}`} className="text-ivory/85 hover:text-gold-bright">{p.email}</a>}
                   </div>
                 ))}
               </div>
